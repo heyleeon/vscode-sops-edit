@@ -1,9 +1,9 @@
 {
   "name": "sops-edit",
-  "displayName": "SOPS easy edit",
+  "displayName": "SOPS easy edit (leeon)",
   "description": "Never again worry about encrypting, decrypting or accidentally committing decrypted files.",
-  "version": "1.0.0",
-  "publisher": "ShipitSmarter",
+  "version": "1.0.2",
+  "publisher": "leeon",
   "author": {
     "name": "ShipitSmarter",
     "url": "https://github.com/ShipitSmarter"
@@ -99,7 +99,7 @@
     "pretest": "npm run compile-tests && npm run compile && npm run lint",
     "lint": "eslint src --ext ts",
     "test": "node ./out/test/runTest.js",
-    "deploy": "vsce publish"
+    "package": "vsce package --out sops-edit.vsix"
   },
   "devDependencies": {
     "@types/chai": "^4.3.5",
@@ -120,7 +120,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ShipitSmarter/vscode-sops-edit"
+    "url": "https://github.com/heyleeon/vscode-sops-edit"
   },
   "galleryBanner": {
     "color": "#1c2237",

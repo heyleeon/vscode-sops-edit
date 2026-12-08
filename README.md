@@ -1,5 +1,13 @@
 # SOPS easy edit
 
+> **This is a personal fork** of [ShipitSmarter/vscode-sops-edit](https://github.com/ShipitSmarter/vscode-sops-edit), installed locally as `leeon.sops-edit`. It is not published to the marketplace. Build and install it with:
+>
+> ```bash
+> npm run package && code --install-extension sops-edit.vsix --force
+> ```
+>
+> Uninstall the marketplace version (`shipitsmarter.sops-edit`) first: both register the same `sops-edit.*` commands.
+
 ![SOPS edit use gif](https://raw.githubusercontent.com/shipitsmarter/vscode-sops-edit/main/img/sops_edit_use_gif.gif)
 
 ![Decrypt Encrypt use gif](https://raw.githubusercontent.com/shipitsmarter/vscode-sops-edit/main/img/decrypt_encrypt_use_gif.gif)
